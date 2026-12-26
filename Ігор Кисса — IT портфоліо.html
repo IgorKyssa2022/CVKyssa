@@ -1,0 +1,300 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Ігор Кисса — IT портфоліо</title>
+<meta name="claude:search" content="Багатомовне резюме-портфоліо IT-фахівця: про себе, досвід, освіта, курси, мови та контакти. Перемикач мов, світла й темна тема, анімована мережа на першому екрані.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* layout: sticky bar, network hero, then titled sections: about, experience timeline, education, courses, languages, contacts */
+:root{--bg:#f2f6f8;--panel:#fff;--ink:#0b2233;--mute:#4d6475;--line:#d5e1e8;--sea:#0a6f8f;--sun:#b85c00;--hero:#08202f;--hi:#eaf6fa;--hm:#a9c6d3;--glow:#49d3e8;--gold:#ffb454;
+--d:'Unbounded','Arial Black',sans-serif;--t:'Manrope',system-ui,sans-serif;--m:'JetBrains Mono',ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#061621;--panel:#0c2231;--ink:#e6f1f5;--mute:#93adbc;--line:#1c3a4d;--sea:#49d3e8;--sun:#ffb454;--hero:#031019;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#061621;--panel:#0c2231;--ink:#e6f1f5;--mute:#93adbc;--line:#1c3a4d;--sea:#49d3e8;--sun:#ffb454;--hero:#031019;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--t)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;padding-block:10px}
+.logo{font:700 15px var(--d);color:var(--sea);text-decoration:none}
+nav{display:flex;gap:18px;overflow-x:auto;min-width:0}
+nav a{color:var(--mute);text-decoration:none;font-weight:500;font-size:14px;white-space:nowrap}
+nav a:hover{color:var(--sea)}
+.tools{display:flex;gap:8px}
+select,.btn{font:600 13px var(--t);color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 10px;cursor:pointer}
+.btn:hover,select:hover{border-color:var(--sea)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#bar{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--sea)}
+.hero{position:relative;background:var(--hero);color:var(--hi);overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;padding-block:84px 72px}
+.kicker{font:600 13px var(--m);color:var(--glow);margin:0 0 14px}
+h1{font:700 clamp(36px,8vw,76px)/1.05 var(--d);margin:0 0 18px;overflow-wrap:anywhere}
+.role{font-size:clamp(17px,2.4vw,21px);color:var(--hm);max-width:36em;margin:0}
+.type{font:400 15px var(--m);color:var(--gold);min-height:1.7em;margin:20px 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta a{padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:700;border:1px solid var(--glow);color:var(--hi);transition:transform .2s}
+.cta a:first-child{background:var(--glow);color:#04202b}
+.cta a:hover{transform:translateY(-2px)}
+.stats{display:flex;flex-wrap:wrap;gap:16px 48px;margin-top:52px;border-top:1px solid #ffffff22;padding-top:24px}
+.stats b{display:block;font:500 28px var(--d);color:var(--hi)}
+.stats span{font-size:13px;color:var(--hm)}
+section{padding-block:64px 0}
+h2{font:500 clamp(22px,3.6vw,30px)/1.25 var(--d);margin:0 0 28px}
+.two{display:grid;grid-template-columns:3fr 2fr;gap:36px}
+.two>*{min-width:0}
+.two p{margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.chips span{border:1px solid var(--line);background:var(--panel);border-radius:99px;padding:6px 14px;font-size:14px}
+.tl{border-left:2px solid var(--line);padding-left:26px;display:grid;gap:18px}
+.job,.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;min-width:0}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:-33px;top:28px;width:12px;height:12px;border-radius:50%;background:var(--sea);box-shadow:0 0 0 4px var(--bg)}
+.when{font:600 12px var(--m);color:var(--sun);margin:0 0 6px}
+h3{font-size:18px;line-height:1.35;margin:0 0 4px}
+.org{color:var(--sea);font-weight:700;margin:0 0 8px}
+.job p:last-of-type,.card p{margin-block:6px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{font:400 12px var(--m);border:1px solid var(--line);border-radius:6px;padding:2px 8px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.card small{color:var(--mute);display:block}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.btn[aria-pressed="true"]{background:var(--sea);border-color:var(--sea);color:var(--bg)}
+.cert{display:flex;flex-direction:column;justify-content:space-between;gap:12px;padding:18px}
+.cert .when{margin:0}
+.more{color:var(--mute);margin:18px 0}
+.plat{display:flex;flex-wrap:wrap;gap:8px}
+.plat a{font:400 13px var(--m);color:var(--sea);border:1px dashed var(--line);border-radius:8px;padding:6px 12px;text-decoration:none}
+.plat a:hover{border-style:solid;border-color:var(--sea)}
+.lang{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.meter{height:8px;background:var(--line);border-radius:9px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--sea);border-radius:9px}
+.lang small{color:var(--mute);text-align:right}
+.contact{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.contact div{min-width:0;overflow-wrap:anywhere}
+.contact a{color:var(--ink);font-weight:700}
+footer{margin-top:72px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+footer .wrap{padding-block:24px}
+@media(max-width:760px){nav{display:none}.two{grid-template-columns:1fr}.hero .wrap{padding-block:52px 48px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+
+<header><div class="wrap">
+<a class="logo" href="#top">IK_</a>
+<nav id="nav"></nav>
+<div class="tools">
+<select id="lang" aria-label="Language">
+<option value="uk">Українська</option><option value="en">English</option><option value="ru">Русский</option><option value="bg">Български</option><option value="de">Deutsch</option><option value="pl">Polski</option><option value="ro">Română</option><option value="fr">Français</option>
+</select>
+<button class="btn" id="theme" type="button" aria-label="Theme">◐</button>
+</div></div><div id="bar"></div></header>
+<main id="top"></main>
+<footer><div class="wrap" id="foot"></div></footer>
+<script>
+const L={
+uk:{name:"Ігор Кисса",kick:"Варна, Болгарія",role:"Студент інформатики, викладач IT-курсів для дітей. Шукаю позицію trainee або junior в IT.",
+type:["Frontend та веб-технології","Тестування ПЗ (QA)","Штучний інтелект","Навчаю дітей програмувати"],
+cta:["Зв’язатися","Мій досвід"],st:["бакалаврські програми","мови спілкування","годин стажування","рік перших IT-курсів"],
+h:["Про мене","Досвід","Освіта","Самостійне навчання","Мови","Контакти"],
+about:["Маю академічну підготовку з інформатики та комп’ютерних наук, добре логічне й аналітичне мислення, сильну мотивацію розвиватися в IT і швидко засвоюю нові знання. Знаю основи комп’ютерних наук, принципи програмування, алгоритмічне мислення, роботу з програмним середовищем та операційними системами.","Прагну довгострокового професійного розвитку, готовий до інтенсивного навчання та стажування з гнучким графіком. Шукаю позицію trainee або junior, де застосую теорію та розвину практичні навички."],
+skills:["Аналітичне мислення","Відповідальність","Дисципліна","Наполегливість","Концентрація","Командна робота"],
+jobs:[["січень 2026 — дотепер","Викладач IT-курсів для дітей","Приватна школа GoIT, відділ GoITeens · онлайн","Навчаю дітей програмувати: вони створюють проєкти й пишуть код просто всередині гри. Веду електронний журнал і використовую сучасні цифрові інструменти."],
+["06.07 — 03.09.2026 · 240 год","Стажер: інтернет-магазин і цифровий маркетинг","«Баш Майстора» ООД, Варна · проєкт BG05SFPR001-3.002-0001 «Від вищої освіти до зайнятості»","Щоденна підтримка й розвиток інтернет-магазину, задачі та дедлайни в Trello, маркетингові дані в Google Sheets, аналіз трафіку в GA4, допомога з рекламними кампаніями."],
+["травень 2024 — вересень 2026","Голова молодіжної ради","Молодіжна рада при сільській раді Кубея","Розвивав молодіжну політику, вів засідання, координував підготовку документів, рішень та ініціатив, представляв раду перед установами й партнерами."],
+["червень — вересень 2025","Керівник","Приватна школа JustSmart · онлайн, телефон","Координував адміністративну та комунікаційну роботу школи, дистанційно працював із клієнтами й командою."],
+["лютий — липень 2024","Direct manager, B2B","Стоматологічний кабінет MEDMBA · онлайн-чат","Спілкувався з B2B-партнерами, координував заявки, вів клієнтську базу в KeyCRM."]],
+edu:[["2025 — 2029 · денна","Бакалавр: Інформатика та комп’ютерні науки","Економічний університет — Варна"],["2025 — 2029 · індивідуальна","Бакалавр: Інтернет-технології та вебресурси в освіті (середня освіта)","Ізмаїльський державний гуманітарний університет"],["2026 — 2030 · індивідуальна","Бакалавр: Історія та археологія. Локальна історія та організація краєзнавчої діяльності зі знанням мови національної спільноти","Ізмаїльський державний гуманітарний університет"],["2024 — 2025 · денна","Болгарська мова й література, історія та цивілізації, географія та економіка","Болгарська недільна школа «Ізворче», с. Кубей / м. Болград, Україна"],["2014 — 2025 · денна","Середня освіта з відзнакою","Кубейський ліцей ім. акад. Олександра Теодорова-Балана, Одеська область"]],
+cats:["Усі","Розробка","QA та безпека","AI і дизайн","Менеджмент","Мови та педагогіка"],
+c:{qa:"Тестувальник ПЗ (QA Engineer)",qa2:"Розширений курс QA Engineer",cy:"Основи кібербезпеки",pd:"Захист персональних даних",d3:"3D-моделювання",fut:"ШІ «Майбутнє починається сьогодні»",cr:"Основи авторського права в креативних індустріях",en:"Англійська для розвитку кар’єри",of:"Word та Excel: інструменти й лайфхаки",dt:"Цифровий викладач",mg:"Школа медіаграмотності"},
+more:"Та багато інших курсів з IT, цифрових технологій і програмування.",plat:"Навчальні платформи",
+ln:["Болгарська","Англійська","Російська","Українська"],lv:["Високий","Середній"],ct:["Телефон · Болгарія","Телефон · Україна","Email","Місто","Соцмережі"],city:"Варна, Болгарія",copy:"Копіювати",done:"Скопійовано"},
+en:{name:"Ihor Kyssa",kick:"Varna, Bulgaria",role:"Computer science student and IT instructor for children, looking for a trainee or junior role in IT.",
+type:["Frontend and web technologies","Software testing (QA)","Artificial intelligence","Teaching kids to code"],
+cta:["Get in touch","My experience"],st:["bachelor programmes","languages","internship hours","year of my first IT courses"],
+h:["About me","Experience","Education","Self-study","Languages","Contacts"],
+about:["I have academic training in informatics and computer science, strong logical and analytical thinking, real motivation to grow in IT and I learn quickly. I know the fundamentals of computer science, programming principles, algorithmic thinking, software environments and operating systems.","I aim for long-term professional growth and am ready for intensive training and an internship with a flexible schedule. I am looking for a trainee or junior position where I can apply theory and build practical skills."],
+skills:["Analytical thinking","Responsibility","Discipline","Persistence","Focus","Teamwork"],
+jobs:[["January 2026 — present","IT instructor for children","GoIT private school, GoITeens department · online","I teach children to program: they build projects and write code right inside a game. I track progress in an electronic gradebook and use modern digital tools."],
+["06.07 — 03.09.2026 · 240 h","Intern: online store and digital marketing","Bash Maystora Ltd, Varna · project BG05SFPR001-3.002-0001 “From Higher Education to Employment”","Daily support and development of the online store, tasks and deadlines in Trello, marketing data in Google Sheets, traffic tracking in GA4, help with ad campaigns."],
+["May 2024 — September 2026","Head of the Youth Council","Youth Council of Kubei Village Council","Developed youth policy, chaired sessions, coordinated documents, decisions and initiatives, represented the council before institutions and partners."],
+["June — September 2025","Manager","JustSmart private school · online, phone","Coordinated the school’s administration and communication, working remotely with clients and the team."],
+["February — July 2024","Direct manager, B2B","MEDMBA dental practice · online chat","Communicated with B2B partners, coordinated requests and managed the client base in KeyCRM."]],
+edu:[["2025 — 2029 · full-time","BSc: Informatics and Computer Science","University of Economics — Varna"],["2025 — 2029 · individual study","Bachelor: Internet Technologies and Web Resources in Education (secondary education)","Izmail State University of Humanities"],["2026 — 2030 · individual study","Bachelor: History and Archaeology. Local history and organisation of regional studies with command of the national community’s language","Izmail State University of Humanities"],["2024 — 2025 · full-time","Bulgarian language and literature, history and civilisations, geography and economics","Izvorche Bulgarian Sunday School, Kubei / Bolhrad, Ukraine"],["2014 — 2025 · full-time","Secondary education with honours","Acad. Alexander Teodorov-Balan Lyceum, Kubei, Odesa region"]],
+cats:["All","Development","QA and security","AI and design","Management","Languages and teaching"],
+c:{qa:"Software Tester (QA Engineer)",qa2:"Advanced QA Engineer course",cy:"Cybersecurity fundamentals",pd:"Personal data protection",d3:"3D modelling",fut:"AI: The Future Starts Today",cr:"Fundamentals of copyright in creative industries",en:"English for career development",of:"Word and Excel: tools and tips",dt:"Digital teacher",mg:"Media literacy school"},
+more:"And many other courses in IT, digital technology and programming.",plat:"Learning platforms",
+ln:["Bulgarian","English","Russian","Ukrainian"],lv:["Advanced","Intermediate"],ct:["Phone · Bulgaria","Phone · Ukraine","Email","City","Social"],city:"Varna, Bulgaria",copy:"Copy",done:"Copied"},
+ru:{name:"Игорь Кисса",kick:"Варна, Болгария",role:"Студент информатики, преподаватель IT-курсов для детей. Ищу позицию trainee или junior в IT.",
+type:["Frontend и веб-технологии","Тестирование ПО (QA)","Искусственный интеллект","Учу детей программировать"],
+cta:["Связаться","Мой опыт"],st:["программы бакалавриата","языка общения","часов стажировки","год первых IT-курсов"],
+h:["Обо мне","Опыт","Образование","Самостоятельное обучение","Языки","Контакты"],
+about:["У меня академическая подготовка по информатике и компьютерным наукам, хорошее логическое и аналитическое мышление, сильная мотивация развиваться в IT, и я быстро усваиваю новое. Знаю основы компьютерных наук, принципы программирования, алгоритмическое мышление, работу с программной средой и операционными системами.","Стремлюсь к долгосрочному профессиональному развитию, готов к интенсивному обучению и стажировке с гибким графиком. Ищу позицию trainee или junior, где смогу применить теорию и развить практические навыки."],
+skills:["Аналитическое мышление","Ответственность","Дисциплина","Настойчивость","Концентрация","Работа в команде"],
+jobs:[["январь 2026 — настоящее время","Преподаватель IT-курсов для детей","Частная школа GoIT, отдел GoITeens · онлайн","Учу детей программировать: они создают проекты и пишут код прямо внутри игры. Веду электронный журнал и использую современные цифровые инструменты."],
+["06.07 — 03.09.2026 · 240 ч","Стажёр: интернет-магазин и цифровой маркетинг","«Баш Майстора» ООД, Варна · проект BG05SFPR001-3.002-0001 «От высшего образования к занятости»","Ежедневная поддержка и развитие интернет-магазина, задачи и дедлайны в Trello, маркетинговые данные в Google Sheets, анализ трафика в GA4, помощь с рекламными кампаниями."],
+["май 2024 — сентябрь 2026","Глава молодёжного совета","Молодёжный совет при сельском совете Кубея","Развивал молодёжную политику, вёл заседания, координировал подготовку документов, решений и инициатив, представлял совет перед учреждениями и партнёрами."],
+["июнь — сентябрь 2025","Управляющий","Частная школа JustSmart · онлайн, телефон","Координировал административную и коммуникационную работу школы, удалённо работал с клиентами и командой."],
+["февраль — июль 2024","Direct manager, B2B","Стоматологический кабинет MEDMBA · онлайн-чат","Общался с B2B-партнёрами, координировал заявки, вёл клиентскую базу в KeyCRM."]],
+edu:[["2025 — 2029 · очно","Бакалавриат: Информатика и компьютерные науки","Экономический университет — Варна"],["2025 — 2029 · индивидуально","Бакалавриат: Интернет-технологии и веб-ресурсы в образовании (среднее образование)","Измаильский государственный гуманитарный университет"],["2026 — 2030 · индивидуально","Бакалавриат: История и археология. Локальная история и организация краеведческой деятельности со знанием языка национальной общины","Измаильский государственный гуманитарный университет"],["2024 — 2025 · очно","Болгарский язык и литература, история и цивилизации, география и экономика","Болгарская воскресная школа «Изворче», с. Кубей / г. Болград, Украина"],["2014 — 2025 · очно","Среднее образование с отличием","Кубейский лицей им. акад. Александра Теодорова-Балана, Одесская область"]],
+cats:["Все","Разработка","QA и безопасность","AI и дизайн","Менеджмент","Языки и педагогика"],
+c:{qa:"Тестировщик ПО (QA Engineer)",qa2:"Расширенный курс QA Engineer",cy:"Основы кибербезопасности",pd:"Защита персональных данных",d3:"3D-моделирование",fut:"ИИ «Будущее начинается сегодня»",cr:"Основы авторского права в креативных индустриях",en:"Английский для карьерного развития",of:"Word и Excel: инструменты и лайфхаки",dt:"Цифровой преподаватель",mg:"Школа медиаграмотности"},
+more:"И многие другие курсы по IT, цифровым технологиям и программированию.",plat:"Учебные платформы",
+ln:["Болгарский","Английский","Русский","Украинский"],lv:["Высокий","Средний"],ct:["Телефон · Болгария","Телефон · Украина","Email","Город","Соцсети"],city:"Варна, Болгария",copy:"Копировать",done:"Скопировано"},
+bg:{name:"Игор Кисса",kick:"Варна, България",role:"Студент по информатика и преподавател на IT курсове за деца. Търся trainee или junior позиция в IT.",
+type:["Frontend и уеб технологии","Софтуерно тестване (QA)","Изкуствен интелект","Уча деца да програмират"],
+cta:["Свържете се","Моят опит"],st:["бакалавърски програми","езика","часа стаж","година на първите IT курсове"],
+h:["За мен","Опит","Образование","Самостоятелно обучение","Езици","Контакти"],
+about:["Аз съм с академична подготовка по информатика и компютърни науки, имам добро логическо и аналитично мислене, силна мотивация за развитие в IT сферата и бързо усвоявам нови знания. Имам основни познания по компютърни науки, принципите на програмирането, алгоритмично мислене, софтуерна среда и операционни системи.","Стремя се към дългосрочно професионално развитие и съм готов за интензивно обучение и стаж с гъвкав график. Търся trainee или junior позиция, в която да прилагам теорията и да развивам практически умения."],
+skills:["Аналитично мислене","Отговорност","Дисциплина","Постоянство","Концентрация","Работа в екип"],
+jobs:[["януари 2026 — настояще","Преподавател на IT курсове за деца","Частно училище GoIT, отдел GoITeens · онлайн","Преподавам програмиране на деца: те създават проекти и кодират вътре в самата игра. Водя електронен дневник и прилагам съвременни дигитални инструменти."],
+["06.07 — 03.09.2026 · 240 ч","Стажант: онлайн магазин и дигитален маркетинг","«Баш Майстора» ООД, Варна · проект BG05SFPR001-3.002-0001 «От висше образование към заетост»","Ежедневна поддръжка и развитие на онлайн магазина, задачи и срокове в Trello, маркетингови данни в Google Sheets, трафик в GA4, съдействие за рекламни кампании."],
+["май 2024 — септември 2026","Председател на младежки съвет","Младежки съвет към селския съвет на Кубей","Развивах младежката политика, ръководех сесии, координирах документи, решения и инициативи, представлявах съвета пред институции и партньори."],
+["юни — септември 2025","Управител","Частно училище JustSmart · онлайн, телефон","Координирах административната и комуникационната дейност, работейки дистанционно с клиенти и екип."],
+["февруари — юли 2024","Direct manager, B2B","Зъболекарски кабинет MEDMBA · онлайн чат","Комуникирах с B2B партньори, координирах заявки и управлявах клиентската база в KeyCRM."]],
+edu:[["2025 — 2029 · редовно","Бакалавър: Информатика и компютърни науки","Икономически университет — Варна"],["2025 — 2029 · индивидуално","Бакалавър: Интернет технологии и уеб ресурси в образованието (средно образование)","Измаилски държавен хуманитарен университет"],["2026 — 2030 · индивидуално","Бакалавър: История и археология. Локална история и организация на краеведска дейност с владеене на езика на националната общност","Измаилски държавен хуманитарен университет"],["2024 — 2025 · редовно","Български език и литература, история и цивилизации, география и икономика","Българско неделно училище «Изворче», с. Кубей / гр. Болград, Украйна"],["2014 — 2025 · редовно","Средно образование с отличен успех","Кубейски лицей „Акад. Александър Теодоров-Балан“, Одеска област"]],
+cats:["Всички","Разработка","QA и сигурност","AI и дизайн","Мениджмънт","Езици и педагогика"],
+c:{qa:"Софтуерен тестер (QA Engineer)",qa2:"Разширен курс QA Engineer",cy:"Основи на киберсигурността",pd:"Защита на личните данни",d3:"3D моделиране",fut:"ИИ «Бъдещето започва днес»",cr:"Основи на авторското право в творческите индустрии",en:"Английски език за кариерно развитие",of:"Word и Excel: инструменти и лайфхаки",dt:"Дигитален преподавател",mg:"Училище за медийна грамотност"},
+more:"И много други курсове по IT, дигитални технологии и програмиране.",plat:"Платформи",
+ln:["Български","Английски","Руски","Украински"],lv:["Високо ниво","Средно ниво"],ct:["Телефон · България","Телефон · Украйна","Email","Град","Социални мрежи"],city:"Варна, България",copy:"Копирай",done:"Копирано"},
+de:{name:"Ihor Kyssa",kick:"Varna, Bulgarien",role:"Informatikstudent und IT-Kursleiter für Kinder, auf der Suche nach einer Trainee- oder Junior-Stelle in der IT.",
+type:["Frontend und Webtechnologien","Softwaretests (QA)","Künstliche Intelligenz","Programmieren für Kinder"],
+cta:["Kontakt aufnehmen","Meine Erfahrung"],st:["Bachelorstudiengänge","Sprachen","Praktikumsstunden","Jahr meiner ersten IT-Kurse"],
+h:["Über mich","Berufserfahrung","Ausbildung","Selbststudium","Sprachen","Kontakt"],
+about:["Ich habe eine akademische Ausbildung in Informatik, ausgeprägtes logisches und analytisches Denken, große Motivation für die IT und lerne schnell. Ich kenne die Grundlagen der Informatik, Programmierprinzipien, algorithmisches Denken, Softwareumgebungen und Betriebssysteme.","Ich strebe eine langfristige berufliche Entwicklung an und bin bereit für intensives Lernen und ein Praktikum mit flexiblen Zeiten. Ich suche eine Trainee- oder Junior-Stelle, um Theorie anzuwenden und Praxis aufzubauen."],
+skills:["Analytisches Denken","Verantwortung","Disziplin","Ausdauer","Konzentration","Teamarbeit"],
+jobs:[["Januar 2026 — heute","IT-Kursleiter für Kinder","Privatschule GoIT, Abteilung GoITeens · online","Ich bringe Kindern das Programmieren bei: Sie entwickeln Projekte und schreiben Code direkt im Spiel. Fortschritte erfasse ich im elektronischen Klassenbuch."],
+["06.07 — 03.09.2026 · 240 Std.","Praktikant: Onlineshop und digitales Marketing","Bash Maystora OOD, Varna · Projekt BG05SFPR001-3.002-0001 „Von der Hochschule in die Beschäftigung“","Pflege und Ausbau des Onlineshops, Aufgaben in Trello, Marketingdaten in Google Sheets, Traffic-Analyse in GA4, Unterstützung bei Werbekampagnen."],
+["Mai 2024 — September 2026","Vorsitzender des Jugendrats","Jugendrat beim Dorfrat Kubej","Jugendpolitik weiterentwickelt, Sitzungen geleitet, Dokumente und Initiativen koordiniert, den Rat gegenüber Institutionen und Partnern vertreten."],
+["Juni — September 2025","Leiter","Privatschule JustSmart · online, Telefon","Verwaltung und Kommunikation der Schule koordiniert, Arbeit mit Kunden und Team aus der Ferne."],
+["Februar — Juli 2024","Direct Manager, B2B","Zahnarztpraxis MEDMBA · Online-Chat","Kommunikation mit B2B-Partnern, Koordination von Anfragen, Kundenverwaltung in KeyCRM."]],
+edu:[["2025 — 2029 · Vollzeit","Bachelor: Informatik und Computerwissenschaften","Wirtschaftsuniversität — Varna"],["2025 — 2029 · Individualstudium","Bachelor: Internettechnologien und Webressourcen in der Bildung (Sekundarschulbildung)","Staatliche Humanistische Universität Ismajil"],["2026 — 2030 · Individualstudium","Bachelor: Geschichte und Archäologie. Lokalgeschichte und Heimatkunde mit Kenntnis der Sprache der nationalen Gemeinschaft","Staatliche Humanistische Universität Ismajil"],["2024 — 2025 · Vollzeit","Bulgarische Sprache und Literatur, Geschichte und Zivilisationen, Geografie und Wirtschaft","Bulgarische Sonntagsschule „Izvorche“, Kubej / Bolhrad, Ukraine"],["2014 — 2025 · Vollzeit","Sekundarabschluss mit Auszeichnung","Lyzeum „Akad. Alexander Teodorow-Balan“, Kubej, Gebiet Odesa"]],
+cats:["Alle","Entwicklung","QA und Sicherheit","KI und Design","Management","Sprachen und Pädagogik"],
+c:{qa:"Softwaretester (QA Engineer)",qa2:"Aufbaukurs QA Engineer",cy:"Grundlagen der Cybersicherheit",pd:"Datenschutz",d3:"3D-Modellierung",fut:"KI: Die Zukunft beginnt heute",cr:"Grundlagen des Urheberrechts in der Kreativwirtschaft",en:"Englisch für die Karriere",of:"Word und Excel: Werkzeuge und Tipps",dt:"Digitale Lehrkraft",mg:"Schule für Medienkompetenz"},
+more:"Und viele weitere Kurse in IT, Digitaltechnik und Programmierung.",plat:"Lernplattformen",
+ln:["Bulgarisch","Englisch","Russisch","Ukrainisch"],lv:["Fortgeschritten","Mittelstufe"],ct:["Telefon · Bulgarien","Telefon · Ukraine","E-Mail","Stadt","Soziale Netzwerke"],city:"Varna, Bulgarien",copy:"Kopieren",done:"Kopiert"},
+pl:{name:"Ihor Kyssa",kick:"Warna, Bułgaria",role:"Student informatyki i nauczyciel kursów IT dla dzieci. Szukam stanowiska trainee lub junior w IT.",
+type:["Frontend i technologie webowe","Testowanie oprogramowania (QA)","Sztuczna inteligencja","Uczę dzieci programować"],
+cta:["Skontaktuj się","Moje doświadczenie"],st:["studia licencjackie","języki","godzin stażu","rok pierwszych kursów IT"],
+h:["O mnie","Doświadczenie","Wykształcenie","Samodzielna nauka","Języki","Kontakt"],
+about:["Mam akademickie przygotowanie z informatyki, dobre myślenie logiczne i analityczne, silną motywację do rozwoju w IT i szybko przyswajam wiedzę. Znam podstawy informatyki, zasady programowania, myślenie algorytmiczne, środowiska programistyczne i systemy operacyjne.","Dążę do długofalowego rozwoju zawodowego, jestem gotów na intensywną naukę i staż z elastycznym grafikiem. Szukam stanowiska trainee lub junior, gdzie zastosuję teorię i rozwinę praktykę."],
+skills:["Myślenie analityczne","Odpowiedzialność","Dyscyplina","Wytrwałość","Koncentracja","Praca zespołowa"],
+jobs:[["styczeń 2026 — obecnie","Nauczyciel kursów IT dla dzieci","Prywatna szkoła GoIT, dział GoITeens · online","Uczę dzieci programowania: tworzą projekty i piszą kod bezpośrednio w grze. Prowadzę dziennik elektroniczny i korzystam z nowoczesnych narzędzi."],
+["06.07 — 03.09.2026 · 240 godz.","Stażysta: sklep internetowy i marketing cyfrowy","Bash Maystora OOD, Warna · projekt BG05SFPR001-3.002-0001 „Od studiów do zatrudnienia”","Obsługa i rozwój sklepu internetowego, zadania w Trello, dane marketingowe w Google Sheets, analiza ruchu w GA4, pomoc przy kampaniach reklamowych."],
+["maj 2024 — wrzesień 2026","Przewodniczący rady młodzieżowej","Rada młodzieżowa przy radzie wsi Kubej","Rozwijałem politykę młodzieżową, prowadziłem posiedzenia, koordynowałem dokumenty i inicjatywy, reprezentowałem radę przed instytucjami."],
+["czerwiec — wrzesień 2025","Kierownik","Prywatna szkoła JustSmart · online, telefon","Koordynowałem administrację i komunikację szkoły, pracując zdalnie z klientami i zespołem."],
+["luty — lipiec 2024","Direct manager, B2B","Gabinet stomatologiczny MEDMBA · czat online","Kontakt z partnerami B2B, koordynacja zgłoszeń i obsługa bazy klientów w KeyCRM."]],
+edu:[["2025 — 2029 · stacjonarnie","Licencjat: Informatyka i nauki komputerowe","Uniwersytet Ekonomiczny — Warna"],["2025 — 2029 · tok indywidualny","Licencjat: Technologie internetowe i zasoby sieciowe w edukacji (wykształcenie średnie)","Izmailski Państwowy Uniwersytet Humanistyczny"],["2026 — 2030 · tok indywidualny","Licencjat: Historia i archeologia. Historia lokalna i regionalistyka ze znajomością języka wspólnoty narodowej","Izmailski Państwowy Uniwersytet Humanistyczny"],["2024 — 2025 · stacjonarnie","Język i literatura bułgarska, historia i cywilizacje, geografia i ekonomia","Bułgarska szkoła niedzielna „Izworcze”, Kubej / Bołgrad, Ukraina"],["2014 — 2025 · stacjonarnie","Wykształcenie średnie z wyróżnieniem","Liceum im. akad. Aleksandra Teodorowa-Bałana, Kubej, obwód odeski"]],
+cats:["Wszystkie","Programowanie","QA i bezpieczeństwo","AI i design","Zarządzanie","Języki i pedagogika"],
+c:{qa:"Tester oprogramowania (QA Engineer)",qa2:"Rozszerzony kurs QA Engineer",cy:"Podstawy cyberbezpieczeństwa",pd:"Ochrona danych osobowych",d3:"Modelowanie 3D",fut:"AI: przyszłość zaczyna się dziś",cr:"Podstawy prawa autorskiego w branżach kreatywnych",en:"Angielski dla rozwoju kariery",of:"Word i Excel: narzędzia i triki",dt:"Cyfrowy nauczyciel",mg:"Szkoła edukacji medialnej"},
+more:"Oraz wiele innych kursów z IT, technologii cyfrowych i programowania.",plat:"Platformy edukacyjne",
+ln:["Bułgarski","Angielski","Rosyjski","Ukraiński"],lv:["Zaawansowany","Średniozaawansowany"],ct:["Telefon · Bułgaria","Telefon · Ukraina","E-mail","Miasto","Media społecznościowe"],city:"Warna, Bułgaria",copy:"Kopiuj",done:"Skopiowano"},
+ro:{name:"Ihor Kyssa",kick:"Varna, Bulgaria",role:"Student la informatică și instructor de cursuri IT pentru copii. Caut un post de trainee sau junior în IT.",
+type:["Frontend și tehnologii web","Testare software (QA)","Inteligență artificială","Îi învăț pe copii să programeze"],
+cta:["Contactează-mă","Experiența mea"],st:["programe de licență","limbi","ore de stagiu","anul primelor cursuri IT"],
+h:["Despre mine","Experiență","Educație","Studiu individual","Limbi","Contact"],
+about:["Am pregătire academică în informatică, gândire logică și analitică bună, motivație puternică pentru domeniul IT și învăț repede. Cunosc bazele informaticii, principiile programării, gândirea algoritmică, mediile software și sistemele de operare.","Urmăresc o dezvoltare profesională pe termen lung și sunt pregătit pentru instruire intensivă și un stagiu cu program flexibil. Caut un post de trainee sau junior în care să aplic teoria și să capăt practică."],
+skills:["Gândire analitică","Responsabilitate","Disciplină","Perseverență","Concentrare","Lucru în echipă"],
+jobs:[["ianuarie 2026 — prezent","Instructor de cursuri IT pentru copii","Școala privată GoIT, departamentul GoITeens · online","Îi învăț pe copii programare: creează proiecte și scriu cod chiar în interiorul jocului. Țin catalogul electronic și folosesc instrumente digitale moderne."],
+["06.07 — 03.09.2026 · 240 h","Stagiar: magazin online și marketing digital","Bash Maystora OOD, Varna · proiectul BG05SFPR001-3.002-0001 „De la studii superioare la ocupare”","Întreținerea și dezvoltarea magazinului online, sarcini în Trello, date de marketing în Google Sheets, trafic în GA4, sprijin pentru campanii."],
+["mai 2024 — septembrie 2026","Președintele consiliului de tineret","Consiliul de tineret de pe lângă consiliul sătesc Kubei","Am dezvoltat politica de tineret, am condus ședințe, am coordonat documente și inițiative și am reprezentat consiliul în fața instituțiilor."],
+["iunie — septembrie 2025","Manager","Școala privată JustSmart · online, telefon","Am coordonat administrația și comunicarea școlii, lucrând la distanță cu clienții și echipa."],
+["februarie — iulie 2024","Direct manager, B2B","Cabinetul stomatologic MEDMBA · chat online","Comunicare cu partenerii B2B, coordonarea solicitărilor și gestionarea clienților în KeyCRM."]],
+edu:[["2025 — 2029 · la zi","Licență: Informatică și știința calculatoarelor","Universitatea de Economie — Varna"],["2025 — 2029 · studiu individual","Licență: Tehnologii internet și resurse web în educație (învățământ secundar)","Universitatea Umanistă de Stat din Izmail"],["2026 — 2030 · studiu individual","Licență: Istorie și arheologie. Istorie locală și activitate de studiere a ținutului, cu cunoașterea limbii comunității naționale","Universitatea Umanistă de Stat din Izmail"],["2024 — 2025 · la zi","Limba și literatura bulgară, istorie și civilizații, geografie și economie","Școala duminicală bulgară „Izvorche”, Kubei / Bolhrad, Ucraina"],["2014 — 2025 · la zi","Studii medii cu distincție","Liceul „Acad. Alexandăr Teodorov-Balan”, Kubei, regiunea Odesa"]],
+cats:["Toate","Dezvoltare","QA și securitate","AI și design","Management","Limbi și pedagogie"],
+c:{qa:"Tester software (QA Engineer)",qa2:"Curs avansat QA Engineer",cy:"Bazele securității cibernetice",pd:"Protecția datelor personale",d3:"Modelare 3D",fut:"AI: viitorul începe astăzi",cr:"Bazele dreptului de autor în industriile creative",en:"Engleză pentru carieră",of:"Word și Excel: instrumente și trucuri",dt:"Profesor digital",mg:"Școala de educație media"},
+more:"Și multe alte cursuri de IT, tehnologii digitale și programare.",plat:"Platforme de învățare",
+ln:["Bulgară","Engleză","Rusă","Ucraineană"],lv:["Avansat","Mediu"],ct:["Telefon · Bulgaria","Telefon · Ucraina","E-mail","Oraș","Rețele sociale"],city:"Varna, Bulgaria",copy:"Copiază",done:"Copiat"},
+fr:{name:"Ihor Kyssa",kick:"Varna, Bulgarie",role:"Étudiant en informatique et formateur IT pour enfants, à la recherche d’un poste de trainee ou junior dans l’IT.",
+type:["Frontend et technologies web","Test logiciel (QA)","Intelligence artificielle","J’apprends aux enfants à coder"],
+cta:["Me contacter","Mon expérience"],st:["licences","langues","heures de stage","année de mes premiers cours IT"],
+h:["À propos","Expérience","Formation","Autoformation","Langues","Contact"],
+about:["J’ai une formation universitaire en informatique, un bon esprit logique et analytique, une forte motivation pour l’IT et j’apprends vite. Je connais les bases de l’informatique, les principes de programmation, l’algorithmique, les environnements logiciels et les systèmes d’exploitation.","Je vise un développement professionnel durable et je suis prêt à une formation intensive et à un stage aux horaires flexibles. Je cherche un poste de trainee ou junior pour appliquer la théorie et acquérir de la pratique."],
+skills:["Esprit d’analyse","Responsabilité","Discipline","Persévérance","Concentration","Travail d’équipe"],
+jobs:[["janvier 2026 — aujourd’hui","Formateur IT pour enfants","École privée GoIT, département GoITeens · en ligne","J’enseigne la programmation aux enfants : ils créent des projets et codent directement dans le jeu. Je suis leurs progrès dans un carnet de notes électronique."],
+["06.07 — 03.09.2026 · 240 h","Stagiaire : boutique en ligne et marketing digital","Bash Maystora OOD, Varna · projet BG05SFPR001-3.002-0001 « De l’enseignement supérieur à l’emploi »","Maintenance et développement de la boutique, tâches dans Trello, données marketing dans Google Sheets, trafic dans GA4, aide aux campagnes publicitaires."],
+["mai 2024 — septembre 2026","Président du conseil de la jeunesse","Conseil de la jeunesse auprès du conseil du village de Koubeï","Développement de la politique de jeunesse, animation des séances, coordination des documents et initiatives, représentation auprès des institutions."],
+["juin — septembre 2025","Responsable","École privée JustSmart · en ligne, téléphone","Coordination de l’administration et de la communication, à distance avec les clients et l’équipe."],
+["février — juillet 2024","Direct manager, B2B","Cabinet dentaire MEDMBA · chat en ligne","Échanges avec les partenaires B2B, coordination des demandes et suivi clients dans KeyCRM."]],
+edu:[["2025 — 2029 · temps plein","Licence : informatique et sciences informatiques","Université d’économie — Varna"],["2025 — 2029 · cursus individuel","Licence : technologies Internet et ressources web dans l’éducation (enseignement secondaire)","Université humanitaire d’État d’Izmaïl"],["2026 — 2030 · cursus individuel","Licence : histoire et archéologie. Histoire locale et études régionales avec maîtrise de la langue de la communauté nationale","Université humanitaire d’État d’Izmaïl"],["2024 — 2025 · temps plein","Langue et littérature bulgares, histoire et civilisations, géographie et économie","École bulgare du dimanche « Izvortche », Koubeï / Bolhrad, Ukraine"],["2014 — 2025 · temps plein","Études secondaires avec mention","Lycée « Acad. Alexandre Teodorov-Balan », Koubeï, région d’Odessa"]],
+cats:["Tout","Développement","QA et sécurité","IA et design","Management","Langues et pédagogie"],
+c:{qa:"Testeur logiciel (QA Engineer)",qa2:"Cours avancé QA Engineer",cy:"Bases de la cybersécurité",pd:"Protection des données personnelles",d3:"Modélisation 3D",fut:"IA : l’avenir commence aujourd’hui",cr:"Bases du droit d’auteur dans les industries créatives",en:"Anglais pour la carrière",of:"Word et Excel : outils et astuces",dt:"Enseignant numérique",mg:"École d’éducation aux médias"},
+more:"Et de nombreux autres cours en IT, numérique et programmation.",plat:"Plateformes d’apprentissage",
+ln:["Bulgare","Anglais","Russe","Ukrainien"],lv:["Avancé","Intermédiaire"],ct:["Téléphone · Bulgarie","Téléphone · Ukraine","E-mail","Ville","Réseaux"],city:"Varna, Bulgarie",copy:"Copier",done:"Copié"}
+};
+const certs=[[1,"qa","25.05.2023"],[1+1,"qa2","05.01.2024"],[2,"cy","2024"],[2,"pd","12.02.2026"],[1,"C/C++ Developer","15.08.2026"],[1,"Introduction to SQL","08.10.2026"],[1,"Frontend Developer","16.04.2024"],[1,"HTML / CSS Specialist","20.06.2024"],[1,"JavaScript Developer","20.04.2024"],[3,"AI Specialist","10.06.2024"],[3,"d3","04.01.2024"],[3,"fut","05.05.2026"],[3,"cr","05.05.2026"],[3,"UX/UI Designer","04.05.2024"],[4,"Project Manager in IT","25.12.2023"],[4,"HR Manager","04.01.2024"],[5,"en","15.12.2025"],[5,"of","06.11.2025"],[5,"dt","05.02.2026"],[5,"mg","03.06.2026"]];
+certs[0][0]=2;
+const tags=[["GoITeens","Game coding"],["Trello","Google Sheets","Google Analytics 4","Ads"],["SendPulse","Business Suite"],["Excel","KeepinCRM"],["KeyCRM","B2B"]];
+const plats=[["GoIT","https://goit.global"],["GeniusSpace","https://genius.space"],["Prometheus","https://prometheus.org.ua"],["Дія.Освіта","https://osvita.diia.gov.ua"],["На Урок","https://naurok.com.ua"],["AI-course","https://ai-course.study"],["EdEra","https://ed-era.com/courses"],["Osvitoria","https://osvitoria.university/courses"],["Simplilearn","https://www.simplilearn.com/"]];
+const social=[["LinkedIn","https://www.linkedin.com/in/ihor-kyssa-1789a0389"],["Facebook","https://www.facebook.com/share/175JfVjsDy/"],["Instagram","https://www.instagram.com/igor_kyssa/"]];
+const $=s=>document.querySelector(s), ids=["about","work","edu","courses","langs","contact"];
+let lang="uk",filter=0;
+const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}}, put=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+
+function certHTML(t){return certs.filter(c=>!filter||c[0]===filter).map(c=>`<article class="card cert"><h3>${t.c[c[1]]||c[1]}</h3><p class="when">${c[2]}</p></article>`).join("")}
+
+function render(){
+ const t=L[lang];
+ document.documentElement.lang=lang;
+ $("#nav").innerHTML=t.h.map((h,i)=>`<a href="#${ids[i]}">${h}</a>`).join("");
+ const sec=(i,body)=>`<section class="wrap" id="${ids[i]}"><h2>${t.h[i]}</h2>${body}</section>`;
+ const contact=(label,val,copy)=>`<div class="card contact"><div><small>${label}</small>${val}</div>${copy?`<button type="button" class="btn" data-copy="${copy}">${t.copy}</button>`:""}</div>`;
+ $("#top").innerHTML=`<div class="hero"><canvas id="net" aria-hidden="true"></canvas><div class="wrap">
+ <p class="kicker">${t.kick}</p><h1>${t.name}</h1><p class="role">${t.role}</p><p class="type">&gt; <span id="typed">${t.type[0]}</span>_</p>
+ <div class="cta"><a href="#contact">${t.cta[0]}</a><a href="#work">${t.cta[1]}</a></div>
+ <div class="stats">${["3","4","240","2023"].map((n,i)=>`<div><b>${n}</b><span>${t.st[i]}</span></div>`).join("")}</div></div></div>`
+ +sec(0,`<div class="two"><div>${t.about.map(p=>`<p>${p}</p>`).join("")}</div><div class="chips">${t.skills.map(s=>`<span>${s}</span>`).join("")}</div></div>`)
+ +sec(1,`<div class="tl">${t.jobs.map((j,i)=>`<article class="job"><p class="when">${j[0]}</p><h3>${j[1]}</h3><p class="org">${j[2]}</p><p>${j[3]}</p><div class="tags">${tags[i].map(x=>`<span>${x}</span>`).join("")}</div></article>`).join("")}</div>`)
+ +sec(2,`<div class="grid">${t.edu.map(e=>`<article class="card"><p class="when">${e[0]}</p><h3>${e[1]}</h3><p>${e[2]}</p></article>`).join("")}</div>`)
+ +sec(3,`<div class="filters">${t.cats.map((c,i)=>`<button type="button" class="btn" data-f="${i}" aria-pressed="${i===filter}">${c}</button>`).join("")}</div><div class="grid" id="certs">${certHTML(t)}</div><p class="more">${t.more}</p><h3>${t.plat}</h3><div class="plat">${plats.map(p=>`<a href="${p[1]}" target="_blank" rel="noopener">${p[0]} ↗</a>`).join("")}</div>`)
+ +sec(4,[[0,0,90],[1,1,60],[2,0,90],[3,0,90]].map(([n,l,w])=>`<div class="lang"><b>${t.ln[n]}</b><div class="meter" aria-hidden="true"><i style="width:${w}%"></i></div><small>${t.lv[l]}</small></div>`).join(""))
+ +sec(5,`<div class="grid">${contact(t.ct[0],'<a href="tel:+359882660054">+359 882 660 054</a>',"+359882660054")}${contact(t.ct[1],'<a href="tel:+380975578749">+380 97 557 87 49</a>',"+380975578749")}${contact(t.ct[2],'<a href="mailto:igorkussa@gmail.com">igorkussa@gmail.com</a>',"igorkussa@gmail.com")}${contact(t.ct[3],`<b>${t.city}</b>`)}${contact(t.ct[4],social.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(" · "))}</div>`);
+ $("#foot").textContent="© 2026 "+t.name;
+ net();
+}
+
+document.addEventListener("click",e=>{
+ const f=e.target.closest("[data-f]"), c=e.target.closest("[data-copy]");
+ if(f){filter=+f.dataset.f;document.querySelectorAll("[data-f]").forEach(b=>b.setAttribute("aria-pressed",b===f));$("#certs").innerHTML=certHTML(L[lang])}
+ if(c){const ok=()=>{c.textContent=L[lang].done;setTimeout(()=>c.textContent=L[lang].copy,1500)};
+  const sel=()=>{const r=document.createRange();r.selectNodeContents(c.previousElementSibling.lastElementChild);getSelection().removeAllRanges();getSelection().addRange(r)};
+  navigator.clipboard?navigator.clipboard.writeText(c.dataset.copy).then(ok,sel):sel()}
+});
+
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let raf, pts=[], mouse={x:-999,y:-999};
+function net(){
+ cancelAnimationFrame(raf);
+ const cv=$("#net"),x=cv.getContext("2d");
+ let w,h;
+ const size=()=>{w=cv.clientWidth;h=cv.clientHeight;const d=devicePixelRatio||1;cv.width=w*d;cv.height=h*d;x.setTransform(d,0,0,d,0,0);
+  pts=Array.from({length:Math.min(80,w/14|0)},()=>({x:Math.random()*w,y:Math.random()*h,a:(Math.random()-.5)*.35,b:(Math.random()-.5)*.35}))};
+ size();
+ cv.parentElement.onpointermove=e=>{const r=cv.getBoundingClientRect();mouse={x:e.clientX-r.left,y:e.clientY-r.top}};
+ (function draw(){
+  if(cv.clientWidth!==w||cv.clientHeight!==h)size();
+  x.clearRect(0,0,w,h);
+  pts.forEach((p,i)=>{p.x=(p.x+p.a+w)%w;p.y=(p.y+p.b+h)%h;
+   x.fillStyle="rgba(73,211,232,.6)";x.fillRect(p.x-1.5,p.y-1.5,3,3);
+   for(const q of [...pts.slice(i+1),mouse]){const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<120){x.strokeStyle=`rgba(73,211,232,${(1-d/120)*.25})`;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}});
+  if(!still)raf=requestAnimationFrame(draw);
+ })();
+}
+
+let w=0,n=0,del=false;
+function type(){
+ const el=$("#typed"),list=L[lang].type,s=list[w%list.length];
+ n+=del?-1:1;n=Math.min(Math.max(n,0),s.length);el.textContent=s.slice(0,n);
+ let ms=del?30:65;
+ if(!del&&n===s.length){del=true;ms=1600}else if(del&&n===0){del=false;w++}
+ setTimeout(type,ms);
+}
+
+addEventListener("scroll",()=>{const d=document.documentElement;$("#bar").style.width=100*scrollY/Math.max(1,d.scrollHeight-innerHeight)+"%"},{passive:true});
+$("#lang").onchange=e=>{lang=e.target.value;n=0;del=false;put("cv-lang",lang);render()};
+$("#theme").onclick=()=>{const d=document.documentElement,cur=d.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");d.dataset.theme=cur==="dark"?"light":"dark"};
+const nav=(navigator.language||"").slice(0,2);
+lang=L[get("cv-lang")]?get("cv-lang"):L[nav]?nav:"uk";
+$("#lang").value=lang;render();if(!still)type();
+</script>
+
+</body></html>
